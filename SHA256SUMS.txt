@@ -1,0 +1,2 @@
+5e7d5caf712be2e3a7995eeb4f8862743cbc5a8bdf1d4db183aeeee33203a418  CampusDesk-v2.1.0-Tarantula-build158-Update-Patch1-macOS-arm64.dmg
+d5c400b0eb0a1e9358d5755613047b0a70182de0d8cec645c288cabb365cf646  CampusDesk-v2.1.0-Tarantula-build158-Update-Patch1-macOS-arm64.zip
